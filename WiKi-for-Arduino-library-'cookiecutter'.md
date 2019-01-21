@@ -24,3 +24,14 @@ Use whichever is appropriate:
 # README.md
 
 Use this as a template: https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/README.md
+
+Remove any mention of: 
+```
+To download. click the DOWNLOADS button in the top right corner, rename the uncompressed folder Adafruit_MCP9808. Check that the Adafruit_MCP9808 folder contains Adafruit_MCP9808.cpp and Adafruit_MCP9808.h
+
+Place the Adafruit_MCP9808 library folder your arduinosketchfolder/libraries/ folder. You may need to create the libraries subfolder if it's your first library. Restart the IDE.
+```
+
+replace with text like
+
+```To install, use the Arduino Library Manager and search for 'Adafruit MCP9808' and install the library```
