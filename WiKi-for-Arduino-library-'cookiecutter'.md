@@ -46,3 +46,8 @@ Follow our detailed guide here https://learn.adafruit.com/the-well-automated-ard
 3. [Submit to Arduino library manager by opening an issue at https://github.com/arduino/Arduino/issues](https://github.com/arduino/Arduino/issues)
 
 later on [you can check if a library is in the Manager by searching here!](https://www.arduinolibraries.info/)
+
+## Update Guide
+* Change guide to use library manager instead of manual installation
+* If there are any other dependencies required, note them in the guide and show how to install those as well
+* Link Doxygen HTML generated dox as an outlink'd page from guide
