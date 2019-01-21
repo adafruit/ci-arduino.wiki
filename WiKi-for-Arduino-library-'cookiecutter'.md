@@ -15,6 +15,12 @@ Change
 
 Add this markdown file https://github.com/adafruit/Adafruit_Community_Code_of_Conduct/blob/master/code-of-conduct.md as **code-of-conduct.md** in the base of the repo
 
+# License file
+Use whichever is appropriate:
+
+* [BSD License (3-clause)](https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/license.txt)
+* [MIT License](https://github.com/adafruit/Adafruit_MLX90393_Library/blob/master/LICENSE)
+
 # README.md
 
 Use this as a template: https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/README.md
