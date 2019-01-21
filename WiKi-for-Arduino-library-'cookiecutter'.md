@@ -15,6 +15,6 @@ Change
 
 Add this markdown file https://github.com/adafruit/Adafruit_Community_Code_of_Conduct/blob/master/code-of-conduct.md as **code-of-conduct.md** in the base of the repo
 
-# Readme.md
+# README.md
 
 Use this as a template: https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/README.md
