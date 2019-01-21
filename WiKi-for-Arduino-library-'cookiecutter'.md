@@ -1,0 +1,12 @@
+This is mostly for internal usages but may be handy for others, here's the things to do to get our Arduino repo into good shape!
+
+# Adding library.properties
+You can use this as a basis: https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/library.properties
+
+Change
+* *Name* to match
+* *url* to match github url
+* set *Version* to 1.0.0 (semver)
+* sentence/paragraph description
+* category must be one of the ones listed here https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification
+* *author* and *maintainer* can be copy-pasted as is!
