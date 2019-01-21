@@ -11,17 +11,17 @@ Change
 * category must be one of the ones listed here https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification
 * *author* and *maintainer* can be copy-pasted as is!
 
-# Code of Conduct
+# Add Code of Conduct
 
 Add this markdown file https://github.com/adafruit/Adafruit_Community_Code_of_Conduct/blob/master/code-of-conduct.md as **code-of-conduct.md** in the base of the repo
 
-# License file
+# Add License file
 Use whichever is appropriate:
 
 * [BSD License (3-clause)](https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/license.txt)
 * [MIT License](https://github.com/adafruit/Adafruit_MLX90393_Library/blob/master/LICENSE)
 
-# README.md
+# Add README.md
 
 Use this as a template: https://github.com/adafruit/Adafruit_MCP9808_Library/blob/master/README.md
 
