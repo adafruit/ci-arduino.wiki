@@ -36,6 +36,10 @@ replace with text like
 
 ```To install, use the Arduino Library Manager and search for 'Adafruit MCP9808' and install the library```
 
+## Add Travis CI and Doxygen
+
+Follow our detailed guide here https://learn.adafruit.com/the-well-automated-arduino-library/
+
 # Add to the Arduino library manager
 1. Set `library.properties` version to 1.0.0 (or whatever)
 2. Make a tagged "release" with 1.0.0 (to match library.properties)
