@@ -10,3 +10,7 @@ Change
 * sentence/paragraph description
 * category must be one of the ones listed here https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification
 * *author* and *maintainer* can be copy-pasted as is!
+
+# Code of Conduct
+
+Add this markdown file https://github.com/adafruit/Adafruit_Community_Code_of_Conduct/blob/master/code-of-conduct.md as **code-of-conduct.md** in the base of the repo
